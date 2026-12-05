@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results and Analysis - DIRAC Field manual</title>
+  <meta name="description" content="Inspect DIRAC Field recordings and impulse responses, choose acoustic parameters and configure graphs or tables.">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="../../assets/manual.css?v=20261109-field-screenshots">
+  <script src="../../assets/manual.js" defer></script>
+</head>
+<body class="manual dirac-field-manual">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://www.acoustics-engineering.com" aria-label="Acoustics Engineering website">
+        <img class="brand-logo" src="../../assets/common/acoustics-engineering-logo.svg" alt="Acoustics Engineering">
+      </a>
+      <a class="all-products" href="../../index.html"><span aria-hidden="true">&larr;</span> All products</a>
+    </div>
+  </header>
+  <div class="manual-layout">
+    <aside class="manual-sidebar" aria-label="Manual navigation">
+      <details class="chapter-menu" open>
+        <summary>DIRAC Field manual</summary>
+        <nav aria-label="DIRAC Field chapters">
+          <ul>
+            <li><a href="../index.html">Overview</a></li>
+            <li><a href="../quick-start/index.html">Quick Start</a></li>
+            <li><a href="../connecting-devices/index.html">Connecting Devices</a></li>
+            <li><a href="../projects-and-groups/index.html">Projects and Measurement Groups</a></li>
+            <li><a href="../measurement-workflow/index.html">Acoustic Measurement Workflow</a></li>
+            <li><a href="../device-controls/index.html">Device Controls</a></li>
+            <li class="chapter-child"><a href="../device-controls/aether/index.html">Aether</a></li>
+            <li class="chapter-child"><a href="../device-controls/echo-atlas/index.html">Echo and Atlas</a></li>
+            <li class="chapter-child"><a href="../device-controls/hbk2755/index.html">HBK 2755</a></li>
+            <li class="chapter-child"><a href="../device-controls/hbk2255/index.html">HBK 2255</a></li>
+            <li><a href="../results-and-analysis/index.html" aria-current="page">Results and Analysis</a></li>
+            <li><a href="../export-and-desktop-dirac/index.html">Export and Desktop DIRAC</a></li>
+            <li><a href="../device-settings/index.html">Device Settings and Maintenance</a></li>
+            <li><a href="../application-settings/index.html">Application Settings</a></li>
+            <li><a href="../troubleshooting/index.html">Troubleshooting</a></li>
+            <li><a href="../release-notes/index.html">Version and Release Information</a></li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+    <main id="main" class="content" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="../index.html">DIRAC Field</a><span aria-hidden="true">/</span><span aria-current="page">Results and Analysis</span></nav>
+      <h1 id="results-and-analysis">Results and Analysis</h1>
+      <p class="notice"><strong>Draft for review:</strong> These DIRAC Field instructions and illustrations are being reviewed.</p>
+      <details class="page-outline">
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+            <li><a href="#open">Open a stored measurement</a></li>
+            <li><a href="#views">Inspect the signal</a></li>
+            <li><a href="#zoom-pan">Zoom and pan the signal views</a></li>
+            <li><a href="#parameters">Select an acoustic parameter</a></li>
+            <li><a href="#display">Set graph and table display options</a></li>
+            <li><a href="#listen">Listen to the stored recording</a></li>
+            <li><a href="#quality">Check quality before reporting</a></li>
+          </ul>
+        </nav>
+      </details>
+<h2 id="open">Open a stored measurement</h2>
+<ol><li>Choose <strong>Projects</strong> from the menu, open the project and group, and tap the measurement.</li><li>Check the title, data type and available views before interpreting a result.</li><li>Select a <strong>Category</strong>, then select a <strong>View</strong> or <strong>Parameter</strong> within that category.</li></ol>
+<p>Each receiver recording has its own measurement entry in the group. Open the entry for the receiver you want to inspect. Each receiver entry has its own measurement number and identifies its receiver. You can inspect and export each result independently, or select several entries for a combined export. Use <a href="../projects-and-groups/index.html#thumbnails">Thumbnails</a> in the group to preview waveforms before opening an entry.</p>
+<p>A measurement with no successful recording cannot be inspected as a waveform. Keep failed or partially completed status distinct from a valid measurement whose numerical result happens to be small.</p>
+<div class="app-screenshots">
+  <figure class="app-screenshot" id="df-28">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-28-measurement-pressure.png" aria-label="Open full-size screenshot: Pressure view">
+      <img src="../../assets/diracfield/df-28-measurement-pressure.png" alt="Pressure view: A stored Aether receiver result with waveform, selectors and audition control." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>Pressure view.</strong> A stored Aether receiver result with waveform, selectors and audition control. <a href="../../assets/diracfield/df-28-measurement-pressure.png">Full size</a>.</figcaption>
+  </figure>
+</div>
+<h2 id="views">Inspect the signal</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">View</th><th scope="col">Use</th></tr></thead><tbody>
+<tr><td>Pressure</td><td>Inspect the waveform over time. Check capture length, unexpected disturbances, flat sections and overload.</td></tr>
+<tr><td>ETC</td><td>Inspect the energy-time curve of an impulse response. This view is offered for impulse-response data.</td></tr>
+<tr><td>Spectrum</td><td>Inspect how the recorded energy is distributed with frequency.</td></tr>
+<tr><td>Spectrogram</td><td>Inspect how frequency content changes over the duration of the recording.</td></tr>
+</tbody></table></div>
+<p>The offered views and parameter categories depend on <strong>Measurement Type</strong>. Ordinary recordings are Signals. Supported sequence processing can produce Impulse responses. If the classification is wrong, correct it through <a href="../projects-and-groups/index.html#metadata">Edit Measurement Metadata</a>; changing that classification alone does not calculate an impulse response from a raw recording.</p>
+<div class="app-screenshots">
+  <figure class="app-screenshot" id="df-29">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-29-impulse-response-etc.png" aria-label="Open full-size screenshot: ETC view">
+      <img src="../../assets/diracfield/df-29-impulse-response-etc.png" alt="ETC view: The energy-time curve of the illustrated impulse response." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>ETC view.</strong> The energy-time curve of the illustrated impulse response. <a href="../../assets/diracfield/df-29-impulse-response-etc.png">Full size</a>.</figcaption>
+  </figure>
+  <figure class="app-screenshot" id="df-30a">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-30a-spectrum.png" aria-label="Open full-size screenshot: Spectrum view">
+      <img src="../../assets/diracfield/df-30a-spectrum.png" alt="Spectrum view: Frequency content of the stored receiver data." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>Spectrum view.</strong> Frequency content of the stored receiver data. <a href="../../assets/diracfield/df-30a-spectrum.png">Full size</a>.</figcaption>
+  </figure>
+  <figure class="app-screenshot" id="df-30b">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-30b-spectrogram.png" aria-label="Open full-size screenshot: Spectrogram view">
+      <img src="../../assets/diracfield/df-30b-spectrogram.png" alt="Spectrogram view: Frequency content over the recording duration, with time and frequency axes." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>Spectrogram view.</strong> Frequency content over the recording duration, with time and frequency axes. <a href="../../assets/diracfield/df-30b-spectrogram.png">Full size</a>.</figcaption>
+  </figure>
+</div>
+<h3 id="zoom-pan">Zoom and pan the signal views</h3>
+<p>Use zoom and pan in the <strong>Pressure</strong>, <strong>ETC</strong>, <strong>Spectrum</strong> and <strong>Spectrogram</strong> views to inspect a smaller part of the recording or frequency range.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Action</th><th scope="col">Touch controls</th><th scope="col">Windows mouse controls</th></tr></thead><tbody>
+<tr><td>Zoom in or out</td><td>Place two fingers over the area of interest. Spread them apart to zoom in, or pinch them together to zoom out.</td><td>Point at the area of interest and turn the mouse wheel forward to zoom in, or backward to zoom out.</td></tr>
+<tr><td>Pan</td><td>After zooming in, drag the graph with one finger to move the displayed area.</td><td>After zooming in, hold the left mouse button and drag the graph.</td></tr>
+<tr><td>Reset</td><td>Double-tap the graph to restore the default ranges.</td><td>Double-click the graph to restore the default ranges.</td></tr>
+</tbody></table></div>
+<p>Zoom changes both axes around the chosen point. Drag horizontally or vertically to inspect another part of the zoomed view. Panning stays within the default axis limits; zooming out restores more of that range. Selecting another view or measurement also restores the default ranges.</p>
+<p>The ETC and Spectrum default to a vertical span of <strong>100 dB</strong>, with the largest displayed value <strong>10 dB below the top</strong>. The ETC peak is normalised to 0 dB, giving default limits of &minus;90 dB to +10 dB.</p>
+<p>For acoustic parameter graphs, set the axis ranges through <a href="#display">Parameter display</a>.</p>
+<h2 id="parameters">Select an acoustic parameter</h2>
+<p>Parameter categories include <strong>Reverberation</strong>, <strong>Level</strong>, <strong>Speech</strong> and <strong>Ratio</strong>. Only parameters appropriate to the measurement are offered.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Parameters</th><th scope="col">What they describe</th></tr></thead><tbody>
+<tr><td>EDT, T10, T20, T30</td><td>Decay-based reverberation measures obtained from different parts of an impulse-response decay.</td></tr>
+<tr><td>Leq</td><td>Equivalent level calculated from stored pressure data. This is an analysis result, separate from Aether's live SLM controls.</td></tr>
+<tr><td>INR</td><td>Impulse-response-to-noise ratio, useful when checking whether the decay supports the desired analysis.</td></tr>
+<tr><td>D50, C50, C80, TS</td><td>Definition, clarity and centre-time measures derived from the distribution of impulse-response energy.</td></tr>
+<tr><td>MTI, STI, STIPA</td><td>Speech-intelligibility results for the applicable data. A dedicated STIPA signal capture and an impulse-response calculation use different input data.</td></tr>
+</tbody></table></div>
+<p>A result may be a single value or a set of frequency-band values. An unavailable band or result indicates that a usable value was not calculated; it is not equivalent to zero. Check the data, decay, noise and acquisition conditions before changing the measurement solely to obtain a number.</p>
+<p>Speech calculations can also use speech/noise level metadata. Check any manual band-level entries, calibration and measurement conditions when comparing results. Source output gain and a measured sound level at the receiver are different quantities.</p>
+<div class="app-screenshots">
+  <figure class="app-screenshot" id="df-31a">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-31a-t20-graph.png" aria-label="Open full-size screenshot: T20 graph">
+      <img src="../../assets/diracfield/df-31a-t20-graph.png" alt="T20 graph: Reverberation time plotted by frequency band." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>T20 graph.</strong> Reverberation time plotted by frequency band. <a href="../../assets/diracfield/df-31a-t20-graph.png">Full size</a>.</figcaption>
+  </figure>
+  <figure class="app-screenshot" id="df-31b">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-31b-t20-table.png" aria-label="Open full-size screenshot: T20 table">
+      <img src="../../assets/diracfield/df-31b-t20-table.png" alt="T20 table: The same parameter in tabular form; an unavailable band is shown as n/a." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>T20 table.</strong> The same parameter in tabular form; an unavailable band is shown as n/a. <a href="../../assets/diracfield/df-31b-t20-table.png">Full size</a>.</figcaption>
+  </figure>
+  <figure class="app-screenshot" id="df-32">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-32-stipa-result.png" aria-label="Open full-size screenshot: STIPA result">
+      <img src="../../assets/diracfield/df-32-stipa-result.png" alt="STIPA result: An example scalar speech-intelligibility result. Check the measurement type and input data when interpreting it." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>STIPA result.</strong> An example scalar speech-intelligibility result. Check the measurement type and input data when interpreting it. <a href="../../assets/diracfield/df-32-stipa-result.png">Full size</a>.</figcaption>
+  </figure>
+</div>
+<h2 id="display">Set graph and table display options</h2>
+<p>For band-based parameter results, tap the settings/gear control to open <strong>Parameter display</strong>. Set the applicable options and tap <strong>Apply</strong>; Close dismisses the dialog without applying the proposed changes.</p>
+<ul><li><strong>Band resolution:</strong> Full octave or Third-octave.</li><li><strong>Representation:</strong> Graph or Table.</li><li><strong>Graph style:</strong> Line or Bar, with optional grid and trace width.</li><li><strong>X-axis range:</strong> the first and last displayed frequency bands.</li><li><strong>Y-axis minimum/maximum:</strong> automatic limits, or explicit numerical values. A manual minimum must be below the maximum.</li></ul>
+<p>Display settings affect presentation and, where applicable, the requested band resolution. They do not correct clipped samples or turn an interrupted capture into a complete recording.</p>
+<div class="app-screenshots">
+  <figure class="app-screenshot" id="df-33">
+    <a class="app-screenshot-link" href="../../assets/diracfield/df-33-parameter-display.png" aria-label="Open full-size screenshot: Parameter display">
+      <img src="../../assets/diracfield/df-33-parameter-display.png" alt="Parameter display: Set band resolution, representation, graph appearance and axis limits." width="1080" height="2199" loading="lazy" decoding="async">
+    </a>
+    <figcaption><strong>Parameter display.</strong> Set band resolution, representation, graph appearance and axis limits. <a href="../../assets/diracfield/df-33-parameter-display.png">Full size</a>.</figcaption>
+  </figure>
+</div>
+<h2 id="listen">Listen to the stored recording</h2>
+<p>Tap the playback triangle on the detail page to audition the stored recording through the phone or tablet's audio output. Tap Stop to end auditioning. This is not a command to Echo, Atlas or HBK 2755. An unavailable-playback message concerns auditioning that stored data; the waveform and export may still be usable.</p>
+<h2 id="quality">Check quality before reporting</h2>
+<p>Review the input waveform and, for an impulse response, the energy decay as well as the final parameter. Check receiver identity, source configuration, calibration, duration and site conditions. Export the measurement for further work when another receiver or more detailed analysis is needed.</p>
+    </main>
+  </div>
+  <footer class="page-footer">Copyright &copy; 2026 Acoustics Engineering.</footer>
+</body>
+</html>

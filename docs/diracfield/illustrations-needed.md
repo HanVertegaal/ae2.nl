@@ -1,6 +1,6 @@
 # DIRAC Field manual — illustrations to provide
 
-This is an authoring checklist, not a chapter in the customer manual. The 60 supplied Android screenshots have been integrated into the relevant chapters, with captions and links to the unmodified native PNGs. Assets and provenance are recorded in `../assets/diracmobile/screenshots.json`. The manual remains a draft for review.
+This is an authoring checklist, not a chapter in the customer manual. The 60 supplied Android screenshots have been integrated into the relevant chapters, with captions and links to the unmodified native PNGs. Assets and provenance are recorded in `../assets/diracfield/screenshots.json`. The manual remains a draft for review.
 
 ## Remaining illustration
 
@@ -100,6 +100,13 @@ The source screenshots remain unchanged in `DiracMobile/UI screenshots`. The pub
 | df-23-echo-user-signals.png | df-23-echo-atlas-user-signals.png |
 
 DF-18b shows physical confirmation **complete** and the final Erase and reset action; its caption reflects that state. DF-36a is explicitly identified as Android's save picker. Displayed app/device versions and numerical measurement results are examples, not release or measurement-validation claims.
+
+## Screenshots to refresh for the current app
+
+- **DF-03:** Show at least two receivers with their selection checkboxes and the hint on Devices.
+- **DF-09a:** Show the Thumbnails switch enabled and waveform previews for successful captures.
+- **DF-34:** Open Export for a whole project on Android or iOS so Share project (.dmpx) is visible.
+- **DF-41a:** Show Measurement settings on an Aether that reports the Input attenuator.
 
 ## Items for text review alongside the screenshots
 
